@@ -232,21 +232,11 @@ a:hover {
   transform: scaleX(1);
 }
 
-/* Phones: stacked menu with hairline rows */
+/* Phones: the two links sit inline (see section 13) */
 @media (max-width: 767.98px) {
-  .site-header .navbar-nav {
-    margin-top: .25rem;
-    padding-bottom: .75rem;
-    border-top: 1px solid var(--line);
-  }
-
-  .site-header .nav-item + .nav-item {
-    border-top: 1px solid var(--line);
-  }
-
   .site-header .nav-link {
-    font-size: 1rem;
-    padding-block: .8rem;
+    font-size: .9375rem;
+    padding-block: .7rem;
   }
 }
 
@@ -388,7 +378,7 @@ a:hover {
 
 /* 7. Sections, kickers, hairline rows ------------------------------------- */
 .section {
-  padding-block: clamp(3.5rem, 2.5rem + 4vw, 7rem);
+  padding-block: clamp(2.25rem, 1.5rem + 2.5vw, 4.25rem);
 }
 
 /* Mono kicker: "01 Now". The number sits in a 1px hairline pill chip. */
@@ -484,7 +474,17 @@ h2.kicker {
 
 /* 8. Resume page ----------------------------------------------------------- */
 .resume {
-  max-width: 64rem;
+  max-width: none;
+}
+
+.resume .role-bullets,
+.resume .plain-list {
+  max-width: 72ch;
+}
+
+.resume .plain-list {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
 }
 
 .page-head {
@@ -758,4 +758,12 @@ h2.kicker {
   .plain-list li + li {
     margin-top: .02in;
   }
+}
+
+/* 13. Phone nav: two links fit inline, so no hamburger (matches the simulator) */
+@media (max-width: 767.98px) {
+  .navbar .navbar-toggler { display: none; }
+  .navbar .navbar-collapse { display: flex !important; flex-basis: auto; flex-grow: 0; }
+  .navbar .navbar-nav { flex-direction: row; gap: 1.1rem; }
+  .navbar > .container, .navbar > .container-fluid { flex-wrap: nowrap; }
 }
