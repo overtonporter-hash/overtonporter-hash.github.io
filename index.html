@@ -1,10 +1,124 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming soon</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.5 system-ui,sans-serif;color:#111214;background:#fff}</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porter Overton</title>
+  <meta name="description" content="Porter Overton: current work, résumé, and a simulator.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400&amp;display=swap">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <script src="js/site.js"></script>
 </head>
-<body><p>Site under construction.</p></body>
+<body>
+  <a class="skip-link visually-hidden-focusable" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand wordmark" href="index.html" aria-current="page">Porter Overton</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="site-nav">
+          <ul class="navbar-nav ms-md-auto">
+            <li class="nav-item"><a class="nav-link draw-link" href="resume.html"><span>Résumé</span></a></li>
+            <li class="nav-item"><a class="nav-link draw-link" href="simulator.html"><span>Simulator</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+          <div class="col-lg-7" data-reveal>
+            <!-- TODO(porter): hero line from his voice note -->
+            <h1 class="display" id="hero-title">Hero line goes here.</h1>
+            <p class="lede">One-line lede goes here.</p>
+            <!-- /TODO(porter): hero line from his voice note -->
+            <div class="pill-row">
+              <a class="btn btn-ink" href="resume.html">Résumé</a>
+              <a class="btn btn-ghost" href="simulator.html">Try the simulator</a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 col-xl-4 offset-xl-1" data-reveal>
+            <figure class="dots-figure">
+              <div class="dots" data-put-in="35" aria-hidden="true"></div>
+              <figcaption>
+                <ul class="dots-key">
+                  <li><span class="key-dot put-in" aria-hidden="true"></span>Money put in</li>
+                  <li><span class="key-dot growth" aria-hidden="true"></span>Growth</li>
+                </ul>
+                <!-- TODO(porter): scenario caption -->
+                <p class="dots-caption"><a href="simulator.html">Scenario caption goes here.</a></p>
+                <!-- /TODO(porter): scenario caption -->
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="now" aria-labelledby="now-title">
+      <div class="container" data-reveal>
+        <h2 class="kicker" id="now-title"><span class="kicker-num">01</span> Now</h2>
+        <ul class="hairline-list">
+          <li class="hairline-row">
+            <div class="row gx-4 gy-1 align-items-baseline">
+              <div class="col-md-4"><h3 class="row-org">Solve Revenue</h3></div>
+              <div class="col-md-5">
+                <p class="row-title">AI Solutions Consultant</p>
+                <p class="row-desc">AI and marketing systems for small law firms</p>
+              </div>
+              <div class="col-md-3 text-md-end"><p class="row-dates">Aug 2026 – Present</p></div>
+            </div>
+          </li>
+          <li class="hairline-row">
+            <div class="row gx-4 gy-1 align-items-baseline">
+              <div class="col-md-4"><h3 class="row-org">KEPTLY</h3></div>
+              <div class="col-md-5">
+                <p class="row-title">Founder and Owner</p>
+                <p class="row-desc">custom products and marketing for hospitality clients</p>
+              </div>
+              <div class="col-md-3 text-md-end"><p class="row-dates">Jul 2026 – Present</p></div>
+            </div>
+          </li>
+          <li class="hairline-row">
+            <div class="row gx-4 gy-1 align-items-baseline">
+              <div class="col-md-4"><h3 class="row-org">Rivvia</h3></div>
+              <div class="col-md-5">
+                <p class="row-title">Sales Representative</p>
+                <p class="row-desc">residential fiber internet sales</p>
+              </div>
+              <div class="col-md-3 text-md-end"><p class="row-dates">May 2026 – Present</p></div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container" data-reveal>
+        <h2 class="kicker" id="about-title"><span class="kicker-num">02</span> About</h2>
+        <!-- TODO(porter): about text from his voice note -->
+        <p class="lede about-text">About paragraph goes here.</p>
+        <!-- /TODO(porter): about text from his voice note -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Porter Overton</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js" defer></script>
+</body>
 </html>
